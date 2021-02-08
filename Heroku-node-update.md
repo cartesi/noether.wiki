@@ -1,4 +1,7 @@
 # Heroku node update procedure:
+[First time update (initial setup needed)](#1---updating-for-the-first-time-using-this-procedure)
+
+[Further updates (setup already performed previously)](#2---updating-after-the-first-time-using-this-procedure)
 
 ## 1 - Updating for the first time using this procedure:
 
