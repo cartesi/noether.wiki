@@ -5,5 +5,5 @@ Node setup:
 
 Update the node:
 
-- Heroku node
+- [Heroku node](https://github.com/cartesi/noether/wiki/Heroku-node-update)
 - Docker node
