@@ -6,4 +6,4 @@ Node setup:
 Update the node:
 
 - [Heroku node](https://github.com/cartesi/noether/wiki/Heroku-node-update)
-- Docker node
+- [Docker node](https://github.com/cartesi/noether/wiki/Docker-node-update)
