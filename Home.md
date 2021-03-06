@@ -3,6 +3,8 @@ Welcome to the noether wiki!
 Node setup:
 - Please read the staking tutorial available [here](https://medium.com/cartesi/running-a-node-and-staking-42523863970e)
 
+Frequently Asked Questions (F.A.Q.) are available [here](https://github.com/cartesi/noether/wiki/F.A.Q.) 
+
 Update the node:
 
 It is a good idea to run the up-to-date version of the Noether node, you can find the changes in the released versions [here](https://github.com/cartesi/noether/blob/master/CHANGELOG.md), and underneath, the procedure to update your node depending on how you run it:
