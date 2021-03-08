@@ -1,8 +1,4 @@
----
-title: FAQ
----
-
-This F.A.Q. is organized by category of questions, if you don't find the question you are looking for, or the solution fails, please contact us at the [Cartesi Technical Community on Discord](https://discord.gg/Pt2NrnS) and we'll be happy to assist you.
+This FAQ is organized by category of questions, if you don't find the question you are looking for, or the solution fails, please contact us at the [Cartesi Technical Community on Discord](https://discord.gg/Pt2NrnS) and we'll be happy to assist you.
 
 &nbsp;
 &nbsp;
