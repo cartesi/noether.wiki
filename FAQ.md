@@ -63,7 +63,7 @@ Regardless of the amount you fund your node with, it is always a good idea to ch
 
 You have to do some math in order to estimate the amount of ETH you'll need for staking.
 
-There is basically a one-time cost to setup the staking operation and a continuous operational cost. You can take a look at the [gas prices](how-much-eth-do-the-transactions-involved-in-staking-ctsi-cost) associated with each operation involved in the staking process and also at this section about the [amount of ETH to fund your node with](#how-much-eth-should-i-fund-my-node-with).
+There is basically a one-time cost to setup the staking operation and a continuous operational cost. You can take a look at the [gas prices](#how-much-eth-do-the-transactions-involved-in-staking-ctsi-cost) associated with each operation involved in the staking process and also at this section about the [amount of ETH to fund your node with](#how-much-eth-should-i-fund-my-node-with).
 
 &nbsp;
 ### Cannot authorize CTSI with my ledger, getting a “Ledger device: Invalid data received” error, what’s wrong?
