@@ -50,9 +50,9 @@ Yes you can, just make sure to double-check the address you are sending the fund
 
 It is hard to predict how much you should fund your node with, since there are lots of moving parts like gas price fluctuation, stakes variation and the intrinsic variation in the block production rate.
 
-For small stakers, putting enough ETH for the node to accept the hire (~31k gas cost) and produce a couple of blocks (~156k gas per block) should be enough to run the node for some time. That would be roughly 343 x gas_price / 1 000 000 ETH.
+For small stakers, putting enough ETH for the node to accept the hire (~31k gas cost) and produce a couple of blocks (~120k gas per block) should be enough to run the node for some time. That would be roughly 271 x gas_price / 1 000 000 ETH.
 
-If you want a more sophisticated estimate, you can calculate a reasonable amount of ETH to fund your node by calculating an approximate block rate production, a somewhat conservative average gas price estimation and the time you expect your node to be funded before funding it again. You can use the Cartesi Explorer calculator (https://explorer.cartesi.io/calculator) to have a grasp on the number of blocks you could produce in a certain period. Input your stake, a period of time you expect to fund your node and check the Projected Period Reward. Divide the projected rewards by the block reward (you may check the value used by the calculator) to get the projected number of blocks produced. Now to get an ETH estimate, pick that number of blocks and multiply by 156k gas cost and by the average gas price you want to consider for that period.
+If you want a more sophisticated estimate, you can calculate a reasonable amount of ETH to fund your node by calculating an approximate block rate production, a somewhat conservative average gas price estimation and the time you expect your node to be funded before funding it again. You can use the Cartesi Explorer calculator (https://explorer.cartesi.io/calculator) to have a grasp on the number of blocks you could produce in a certain period. Input your stake, a period of time you expect to fund your node and check the Projected Period Reward. Divide the projected rewards by the block reward (you may check the value used by the calculator) to get the projected number of blocks produced. Now to get an ETH estimate, pick that number of blocks and multiply by 120k gas cost and by the average gas price you want to consider for that period.
 
 You may take a look at sites like [etherscan gas price history page](https://etherscan.io/chart/gasprice) and [gitcoin gas price history page](https://gitcoin.co/gas/history?breakdown=hourly) to estimate an average gas price value.
 
@@ -220,7 +220,7 @@ The costs involved in terminating your operation are:
 
 The costs involved in normal operations are:
 
-- Successful block production: 156k gas (from node wallet)
+- Successful block production: 120k gas (from node wallet)
 - Reverted block production transaction: ~65k gas (from node wallet)
 - Transferring more funds to node: 21k gas + amount of eth you fund your node with (from user wallet)
 
