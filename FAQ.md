@@ -54,7 +54,7 @@ For small stakers, putting enough ETH for the node to accept the hire (~31k gas 
 
 If you want a more sophisticated estimate, you can calculate a reasonable amount of ETH to fund your node by calculating an approximate block rate production, a somewhat conservative average gas price estimation and the time you expect your node to be funded before funding it again. You can use the Cartesi Explorer calculator (https://explorer.cartesi.io/calculator) to have a grasp on the number of blocks you could produce in a certain period. Input your stake, a period of time you expect to fund your node and check the Projected Period Reward. Divide the projected rewards by the block reward (you may check the value used by the calculator) to get the projected number of blocks produced. Now to get an ETH estimate, pick that number of blocks and multiply by 120k gas cost and by the average gas price you want to consider for that period.
 
-There is also a template Google sheet you can use to help you to estimate the ETH amount you need [here](https://docs.google.com/spreadsheets/d/1TGFG71iv4Hnck7a5BivBMlp5qgcXJdzbbbjHQGNpdC4/template/preview)
+There is also a template Google sheet you can use to help you to estimate the ETH amount you need [here](https://docs.google.com/spreadsheets/d/1TGFG71iv4Hnck7a5BivBMlp5qgcXJdzbbbjHQGNpdC4/template/preview).
 
 You may take a look at sites like [etherscan gas price history page](https://etherscan.io/chart/gasprice) and [gitcoin gas price history page](https://gitcoin.co/gas/history?breakdown=hourly) to estimate an average gas price value.
 
@@ -67,7 +67,7 @@ You have to do some math in order to estimate the amount of ETH you'll need for 
 
 There is basically a one-time cost to setup the staking operation and a continuous operational cost. You can take a look at the [gas prices](#how-much-eth-do-the-transactions-involved-in-staking-ctsi-cost) associated with each operation involved in the staking process and also at this section about the [amount of ETH to fund your node with](#how-much-eth-should-i-fund-my-node-with).
 
-There is also a template Google sheet you can use to help you to estimate the ETH amount you need [here](https://docs.google.com/spreadsheets/d/1TGFG71iv4Hnck7a5BivBMlp5qgcXJdzbbbjHQGNpdC4/template/preview)
+There is also a template Google sheet you can use to help you to estimate the ETH amount you need [here](https://docs.google.com/spreadsheets/d/1TGFG71iv4Hnck7a5BivBMlp5qgcXJdzbbbjHQGNpdC4/template/preview).
 
 &nbsp;
 ### Cannot authorize CTSI with my ledger, getting a “Ledger device: Invalid data received” error, what’s wrong?
