@@ -5,6 +5,7 @@ Node setup:
 
 Frequently Asked Questions (F.A.Q.):
 - Available [here](https://github.com/cartesi/noether/wiki/FAQ)
+- There is also a another F.A.Q. [here](https://github.com/cartesi/noether/wiki/Testnet-FAQ) containing information specific to the testnet version of Noether
 
 Update the node:
 
