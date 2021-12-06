@@ -4,7 +4,8 @@ Node setup:
 - Please read the staking tutorial available [here](https://medium.com/cartesi/running-a-node-and-staking-42523863970e)
 
 Frequently Asked Questions (F.A.Q.):
-- Available [here](https://github.com/cartesi/noether/wiki/FAQ)
+- For running your own node and staking directly, the FAQ is [here](https://github.com/cartesi/noether/wiki/FAQ)
+- For delegating your stake to a pool or running your own pool, the FAQ is [here](https://github.com/cartesi/noether/wiki/Stake-Delegation-FAQ)
 - There is also another F.A.Q. [here](https://github.com/cartesi/noether/wiki/Testnet-FAQ) containing information specific to the testnet version of Noether
 
 Update the node:
