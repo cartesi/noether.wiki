@@ -46,7 +46,7 @@ No, just add your stake using the Cartesi Explorer as you did the first time. Yo
 &nbsp;
 ### Can I transfer funds to my node directly from an exchange?
 
-Yes you can, just make sure to double-check the address you are sending the funds to is the one from your node as there is no way to "get a refund" on funds transferred to the wrong address.
+Yes you can, just make sure to double-check the address you are sending the funds to is the one of your node as there is no way to "get a refund" on funds transferred to the wrong address.
 
 &nbsp;
 ### How much ETH should I fund my node with?
