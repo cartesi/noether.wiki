@@ -1,4 +1,4 @@
-This FAQ is organized by category of questions and focuses on directly taking by running your own node. There is a different page focusing on delegating your stake to a decentralized pool, available [here](https://github.com/cartesi/noether/wiki/Stake-Delegation-FAQ). If you don't find the question you are looking for, or the solution fails, please contact us at the [Cartesi Technical Community on Discord](https://discord.gg/Pt2NrnS) and we'll be happy to assist you.
+This FAQ is organized by category of questions and focuses on directly staking by running your own node. There is a different page focusing on delegating your stake to a decentralized pool, available [here](https://github.com/cartesi/noether/wiki/Stake-Delegation-FAQ). If you don't find the question you are looking for, or the solution fails, please contact us at the [Cartesi Technical Community on Discord](https://discord.gg/Pt2NrnS) and we'll be happy to assist you.
 
 &nbsp;
 &nbsp;
