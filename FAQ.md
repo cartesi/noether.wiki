@@ -10,10 +10,10 @@ This FAQ is organized by category of questions, if you don't find the question y
 
 Currently there are 3 different options available to stake CTSI:
 
- 1) You can delegate your CTSI to a decentralized pool of your choice. Each pool has its own commission taken from pool rewards to cover their costs and generate profit. The tutorial to do so is [here](https://medium.com/cartesi/noethers-staking-delegation-full-mainnet-release-is-now-live-92334e91fbb1) 
- 
-2)You are able to stake directly by running your own node to represent your stake. This can be a good option for you if you have a relatively large amount of CTSI and the patience/ability to monitor the node and make sure it's running correctly 24/7. The tutorial for this options is [here](https://medium.com/cartesi/running-a-node-and-staking-42523863970e) 
- 
+1) You can delegate your CTSI to a decentralized pool of your choice. Each pool has its own commission taken from pool rewards to cover their costs and generate profit. The tutorial to do so is [here](https://medium.com/cartesi/noethers-staking-delegation-full-mainnet-release-is-now-live-92334e91fbb1)
+
+2) You are able to stake directly by running your own node to represent your stake. This can be a good option for you if you have a relatively large amount of CTSI and the patience/ability to monitor the node and make sure it's running correctly 24/7. The tutorial for this options is [here](https://medium.com/cartesi/running-a-node-and-staking-42523863970e)
+
 3) You can stake indirectly using a 3rd party custodian centralized service, like Binance, CoinOne and MyCointainer. Each service has its own set of policies, rules, fees, etc so make sure to educate yourself on those and ask the 3rd party to clear any of your doubts in case you choose to follow that route.
 
 &nbsp;
