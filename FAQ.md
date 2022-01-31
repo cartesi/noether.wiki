@@ -39,11 +39,6 @@ Currently we support Chrome and Firefox. Other browsers that support Metamask mi
 Current requirements are really low, just a computer or VPS running 24/7, a reliable internet connection and a stable Ethereum Gateway. Your "mining power" is proportional to your stake, not your hardware. Do check periodically for changes in the requirements as they tend to be updated with new releases of Noether.
 
 &nbsp;
-### Is Heroku free tier enough to run my node 24/7?
-
-By default, no. The free tier provides 550 free dyno hours, but if you add your credit card to your account, Heroku increases that limit to [1000 free dyno hours](https://devcenter.heroku.com/articles/free-dyno-hours#free-dyno-hour-pool) - enough to run your node 24/7 free of charge.
-
-&nbsp;
 ### I want to stake more CTSI, do I need to do something on my node?
 
 No, just add your stake using the Cartesi Explorer as you did the first time. You might need to increase the allowance in case you set a limit lower than the final amount of ctsi you want to skate. After placing your new stake and the staking transaction goes through, your CTSI will mature for 6 hours. When the maturation period is over, the CTSI you staked will automatically count towards your block production chances. Keep in mind that if you stake more CTSI while you still have CTSI maturing, the maturation period will be reset for your previously maturing stake.
