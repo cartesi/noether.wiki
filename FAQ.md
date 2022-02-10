@@ -92,20 +92,11 @@ Please check the [Noether update wiki page](https://github.com/cartesi/noether/w
 &nbsp;
 ### How do backup my Cartesi Node wallet?
 
-It depends on the kind of node you are running.
-
-* For Heroku nodes:
-    * Go to the [Heroku Dashboard](https://dashboard.heroku.com/apps)
-    * Select your node's app and click on the "settings" tab
-    * There is a section called "Config Vars", press the "Reveal Config Vars" button in it
-    * Once the Config Vars are revealed, you will notice one called "SEED" (alternatively you can also have a variable called "MNEMONIC" for that, in case you moved your wallet from a docker node). That is the variable responsible to store a value that is used to derive your node wallet. You can save the value somewhere safe to replicate your node wallet in case you need it. Bare in mind that this value is not encrypted so anyone in possession of this value can directly derive your node wallet and manipulate its funds.
-
-* For docker nodes:
-    * There are 2 alternatives, the more secure one is making a copy of the encrypted wallet file
-        * Backing up the encrypted wallet file
-            * Open a terminal and input this command to make a copy of the encrypted wallet file: ```docker cp cartesi_noether:/root/.ethereum/key key.backup```. It will create a file called key.backup on the current directory that is a copy of your node's encrypted wallet
-        * Backing up the wallet mnemonic
-            * Open a terminal and input this command to export the wallet mnemonic: ```docker run -it -v cartesi_wallet:/root/.ethereum cartesi/noether export```. It will print the 12-word mnemonic that can be used to generate the node's wallet. As this is not encrypted, take extra care on how to store it since anyone in possession of this can directly derive your node wallet and manipulate its funds.
+* There are 2 alternatives, the more secure one is making a copy of the encrypted wallet file
+    * Backing up the encrypted wallet file
+        * Open a terminal and input this command to make a copy of the encrypted wallet file: ```docker cp cartesi_noether:/root/.ethereum/key key.backup```. It will create a file called key.backup on the current directory that is a copy of your node's encrypted wallet
+    * Backing up the wallet mnemonic
+        * Open a terminal and input this command to export the wallet mnemonic: ```docker run -it -v cartesi_wallet:/root/.ethereum cartesi/noether export```. It will print the 12-word mnemonic that can be used to generate the node's wallet. As this is not encrypted, take extra care on how to store it since anyone in possession of this can directly derive your node wallet and manipulate its funds.
 
 &nbsp;
 ###  How do I change my Ethereum Network Gateway?
