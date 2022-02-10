@@ -73,23 +73,7 @@ There is also a template Google sheet you can use to help you to estimate the ET
 &nbsp;
 ### Cannot authorize CTSI with my ledger, getting a “Ledger device: Invalid data received” error, what’s wrong?
 
-You have to [enable contract data in transactions](https://github.com/LedgerHQ/app-ethereum/issues/43) in the Ethereum application of your ledger . Procedure from [Ledger documentation](https://support.ledger.com/hc/en-us/articles/115005200009-Set-up-and-use-MyEtherWallet):
-
->Enabling contract data
->
->If you want to send ERC-20 tokens, you need to activate contract data on your device. Otherwise, invalid status 6a80 is returned.
->
->To enable contract data:
->
->* Connect and unlock your Ledger device.
->
->* Open the Ethereum application.
->
->* Press the right button to navigate to Settings. Then press both buttons to validate.
->
->* In the Contract data settings, press both buttons to allow contract data in transactions.
->
->* The device displays Allowed.
+You have to enable blind signing in the Ethereum application of your ledger. Procedure from [Ledger documentation](https://support.ledger.com/hc/en-us/articles/4405481324433-Enable-blind-signing-in-the-Ethereum-ETH-app?docs=true).
 
 &nbsp;
 ### I hired my node in the Cartesi Explorer, but I am stuck with the "Cancel Hire" button in the Explorer. What's going on?
