@@ -87,7 +87,7 @@ It is probably a good idea to check if the hire transaction was correctly proces
 &nbsp;
 ### How do I update my Cartesi Node?
 
-It depends on the kind of node you are running. Please check the [Noether wiki page](https://github.com/cartesi/noether/wiki) and select the correct type of node to obtain the right procedure to update.
+Please check the [Noether update wiki page](https://github.com/cartesi/noether/wiki/Docker-node-update).
 
 &nbsp;
 ### How do backup my Cartesi Node wallet?
