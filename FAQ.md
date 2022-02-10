@@ -101,20 +101,10 @@ Please check the [Noether update wiki page](https://github.com/cartesi/noether/w
 &nbsp;
 ###  How do I change my Ethereum Network Gateway?
 
-It depends on your setup.
-
-* For Heroku nodes:
-    * Go to the [Heroku Dashboard](https://dashboard.heroku.com/apps)
-    * Select your node's app and click on the "settings" tab
-    * There is a section called "Config Vars", press the "Reveal Config Vars" button in it
-    * Once the Config Vars are revealed, you will notice one called "URL". That is the variable responsible to tell your node which Ethereum Network Gateway to use. You can edit it's value with the url of the Ethereum Network Gateway you wish to use and save
-    * Once Saved, your node's Heroku dyno will restart to apply the changes. Check your node's log to make sure it started without any problems
-
-* For docker nodes:
-    * Stop your node (one way to do it is using the ```docker kill cartesi_noether``` command on a terminal, if you are using the default name for the node container)
-    * Edit the command you used to start your node before (it should be something like this ```docker pull cartesi/noether; docker run -it --rm --name cartesi_noether -v cartesi_wallet:/root/.ethereum cartesi/noether --url https://eth.cartesi.io --wallet /root/.ethereum/key --create --verbose```), replacing the value in the ```--url``` parameter with the url of the new Ethereum Network Gateway you wish to use (example: old value ```--url https://eth.cartesi.io``` and new value ```--url https://mainnet.infura.io/v3/your_infura_project_id_here```)
-    * Start your node using the command from the previous step, enter your password when prompted
-    * If you are on a terminal, once your node resumes operations, detach from it (default key sequence is ```ctrl+p``` followed by ```ctrl+q```, you can learn more about attaching to/detaching from a container in the [official docker documentation](https://docs.docker.com/engine/reference/commandline/attach/)) so your node keeps running once you close the terminal
+* Stop your node (one way to do it is using the ```docker kill cartesi_noether``` command on a terminal, if you are using the default name for the node container)
+* Edit the command you used to start your node before (it should be something like this ```docker pull cartesi/noether; docker run -it --rm --name cartesi_noether -v cartesi_wallet:/root/.ethereum cartesi/noether --url <YOUR_OLD_ETHEREUM_GATEWAY_URL_HERE> --wallet /root/.ethereum/key --create --verbose```), replacing the value in the ```--url``` parameter with the url of the new Ethereum Network Gateway you wish to use (example: old value ```--url https://myoldethgateway.com``` and new value ```--url https://mainnet.infura.io/v3/your_infura_project_id_here```)
+* Start your node using the command from the previous step, enter your password when prompted
+* If you are on a terminal, once your node resumes operations, detach from it (default key sequence is ```ctrl+p``` followed by ```ctrl+q```, you can learn more about attaching to/detaching from a container in the [official docker documentation](https://docs.docker.com/engine/reference/commandline/attach/)) so your node keeps running once you close the terminal
 
 &nbsp;
 ### I am getting some network errors in my node's log, should I worry?
