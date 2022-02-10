@@ -156,11 +156,6 @@ Producing a block demands spending gas. When your node funds are below a certain
 When you issue a transaction on the Ethereum Network, the time for it to be processed depends on multiple factors like how busy the network is, the amount of pending transactions, current gas prices, etc. The Nother node uses the average gas price of recently processed transactions and a gas price multiplier when setting the transaction gas price in order to avoid having the transaction pending for long. Still, it is possible that there is a sudden gas price surge and your transaction gets stuck on the transaction pool. If that happens when trying to produce a block, it might delay the transaction enough so that another user produces the block before you and, when the transaction is processed, it reverts because you are no longer eligible to produce a block. This should not happen frequently, so if you are experiencing this a lot, let us know to check if there is something wrong with your node.
 
 &nbsp;
-### I am looking at my Heroku node logs and cannot find the node address, where is it?
-
-Heroku shows just some previous lines of the logs using the web interface (also known as tail). To check your node address the easiest way is keeping your logs open and issuing a restart. To do so, select the option “restart all dynos” under the “more” button of your node’s Heroku App Dashboard. After the restart, your node address will be printed in your node’s log.
-
-&nbsp;
 &nbsp;
 # Fees and costs
 
