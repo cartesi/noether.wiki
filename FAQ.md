@@ -212,16 +212,16 @@ One thing to keep in mind is that comparing your block production with others in
 Currently the reward is 2900 CTSI, this value is bound to last for approximately 6 months. You may read more about this on the [Medium post](https://medium.com/cartesi/ctsi-mining-how-it-works-37d3dc6d86e0).
  
 &nbsp;
-### How does the calculator work and how precise is it?
+### How can I have a grasp on what to expect for my block production?
 
-The calculator is a tool developed to give some insight to the users and help them have a grasp on what to expect in different scenarios. The calculator works using a simplified model that outputs average expected rewards considering constant stakes from all users, constant block rewards and nodes perfectly functional 24/7 among other differences from the real system. The logic used by the calculator to produce it's output is summarized bellow:
+The PoS is probabilistic, so there is no way to tell exactly what is going to happen. However, making some simplifications on the PoS model, it's possible to calculate some averages that can give some insight on what to expect. Given this simplified model, you can tweak the parameters for a "best case" and a "worst case" scenario so you a range of likely outcomes. The simplified model we'll describe considers constant stakes from all users, constant block rewards and nodes perfectly functional 24/7 among other differences from the real system. The logic to calculate this simplified model's output is summarized bellow:
 
 ```
-# user_stake is an input of the calculator
-# total_stakes is an input of the calculator
+# user_stake is an input of the model
+# total_stakes is an input of the model
 user_stake_percent = user_stake / total_stakes
 
-# num_days is an input of the calculator
+# num_days is an input of the model
 # blocks_per_day is the average number of blocks produced by the PoS, currently it's ~48 (~30min between blocks)
 total_blocks = num_days * blocks_per_day
 
@@ -229,25 +229,20 @@ total_blocks = num_days * blocks_per_day
 blocks_by_user = user_stake_percent * total_blocks
 
 # blocks_by_user is calculated above
-# block_reward has the value of the current block reward, and it's displayed in the calculator
+# block_reward has the value of the current block reward, currently it's 2900 CTSI/block
 projected_period_rewards = blocks_by_user * block_reward
 
 # user_stake_percent is calculated above
-# blocks_per_year is the average number of blocks produced be the PoS in a year, currently it's ~17520 (~30min between blocks)
-# block_reward has the value of the current block reward, and it's displayed in the calculator
-# user_stake is an input of the calculator
+# blocks_per_year is the average number of blocks produced by the PoS in a year, currently it's ~17520 (~30min between blocks)
+# block_reward has the value of the current block reward, currently it's 2900 CTSI/block
+# user_stake is an input of the model
 projected_annual_earnings = (user_stake_percent * blocks_per_year * block_reward) / user_stake
 ```
 
-The values displayed in the calculator are the values of the projected_period_rewards and projected_annual_earnings in the logic above. The actual calculations performed by the calculator are more complex than those as they retrieve historical data from the blockchain to improve accuracy. 
-
-The calculator is loaded with the Total Staked valued initialized with the Effective Total Stake value. This value is an estimate of the staked values represented by nodes that are working correctly. It is calculated indirectly using the average mining difficulty of the past 10 blocks.
-
-Some thigs to bare in mind when using the calculator:
-
-- The PoS system is probabilistic and the output of the calculator is an expected average. You can understand what that means with an example: if you got a reward for flipping a coin and getting a head, and you flipped a coin twice, you could 3 possible outcomes (disregarding the order): two heads, two tails or a head and a tail. The actual reward you could get would be nothing, one or two rewards, but the average reward if you had a large number of persons doing that, would be very close to one. That average value for a very large number of users within the given situation is what the calculator outputs. It is very useful for having a grasp on what to expect but in practice what actually happens in your case will probably not match that exact output.
-- The calculator considers constant difficulty, stakes, reward values, etc on it's calculations. In practice, difficulty varies a lot due to multiple reasons (nodes are not online and working perfectly 24/7, users withdraw and stake CTSI all the time, etc) so when using the calculator it is wise to simulate a couple of extreme scenarios, one with a very high total staked value, to use as worst-case scenario, and another one with a very low total staked value, to use as a best-case scenario. Those are usefull to have a better range of what to expect.
-- Your node only produces blocks when functioning properly, so the more it is interrupted and has problems, the more your results will probably diverge from the value provided by the calculator.
+Some thigs to bare in mind when using this model:
+- The PoS system is probabilistic and the output of the model is an expected average. You can understand what that means with an example: if you got a reward for flipping a coin and getting a head, and you flipped a coin twice, you could have 3 possible outcomes (disregarding the order): two heads, two tails or a head and a tail. The actual reward you could get would be nothing, one or two rewards, but the average reward if you had a large number of people doing that, would be very close to one. That average value for a very large number of users within the given situation is what the model outputs. It is very useful for having a grasp on what to expect but in practice what actually happens in your case will probably not match that exact output.
+- The model considers constant difficulty, stakes, reward values, etc on it's calculations. In practice, difficulty varies a lot due to multiple reasons (nodes are not online and working perfectly 24/7, users withdraw and stake CTSI all the time, etc) so when using the model it is wise to simulate a couple of extreme scenarios, one with a very high total staked value, to use as worst-case scenario, and another one with a very low total staked value, to use as a best-case scenario. Those are useful to have a better range of what to expect.
+- Your node only produces blocks when functioning properly, so the more it is interrupted and has problems, the more your results will probably diverge from the value provided by the model.
  
 &nbsp;
 ### Is it better to run my own node or to use a 3rd-party custodial service to stake?
